@@ -6961,10 +6961,14 @@
 [
 "2026-10",
 6.7
+],
+[
+"2026-11",
+6.4
 ]
 ],
 "source_url": "https://data-explorer.oecd.org",
-"stored": "2026-11-09"
+"stored": "2026-12-08"
 },
 "unemployment-g7/deu": {
 "obs": [
