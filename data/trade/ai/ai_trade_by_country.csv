@@ -3239,7 +3239,7 @@ product,computer_systems,option1,EU,exports,2026-Q2,37.78
 product,computer_systems,option1,US,exports,2026-Q2,5.72
 product,computer_systems,option1,East Asia,exports,2026-Q2,5.44
 product,computer_systems,option1,Rest of world,exports,2026-Q2,20.2
-product,computer_systems,option1,EU,exports,2026-Q3,42.11
+product,computer_systems,option1,EU,exports,2026-Q3,42.19
 product,computer_systems,option1,US,exports,2026-Q3,10.31
 product,computer_systems,option1,East Asia,exports,2026-Q3,5.78
 product,computer_systems,option1,Rest of world,exports,2026-Q3,23.38
@@ -3411,7 +3411,7 @@ product,computer_systems,option1,EU,imports,2026-Q2,79.01
 product,computer_systems,option1,US,imports,2026-Q2,22.98
 product,computer_systems,option1,East Asia,imports,2026-Q2,20.23
 product,computer_systems,option1,Rest of world,imports,2026-Q2,7.22
-product,computer_systems,option1,EU,imports,2026-Q3,77.46
+product,computer_systems,option1,EU,imports,2026-Q3,77.52
 product,computer_systems,option1,US,imports,2026-Q3,12.63
 product,computer_systems,option1,East Asia,imports,2026-Q3,19.56
 product,computer_systems,option1,Rest of world,imports,2026-Q3,28.33
@@ -3583,9 +3583,9 @@ product,computer_systems,option1-origin,EU,imports,2026-Q2,64.06
 product,computer_systems,option1-origin,US,imports,2026-Q2,27.13
 product,computer_systems,option1-origin,East Asia,imports,2026-Q2,30.6
 product,computer_systems,option1-origin,Rest of world,imports,2026-Q2,7.66
-product,computer_systems,option1-origin,EU,imports,2026-Q3,62.25
+product,computer_systems,option1-origin,EU,imports,2026-Q3,62.3
 product,computer_systems,option1-origin,US,imports,2026-Q3,16.96
-product,computer_systems,option1-origin,East Asia,imports,2026-Q3,29.99
+product,computer_systems,option1-origin,East Asia,imports,2026-Q3,30.0
 product,computer_systems,option1-origin,Rest of world,imports,2026-Q3,28.78
 product,computer_units_other,option1,EU,exports,2016-Q1,30.57
 product,computer_units_other,option1,US,exports,2016-Q1,10.2
@@ -3755,7 +3755,7 @@ product,computer_units_other,option1,EU,exports,2026-Q2,50.48
 product,computer_units_other,option1,US,exports,2026-Q2,9.93
 product,computer_units_other,option1,East Asia,exports,2026-Q2,60.82
 product,computer_units_other,option1,Rest of world,exports,2026-Q2,12.1
-product,computer_units_other,option1,EU,exports,2026-Q3,63.16
+product,computer_units_other,option1,EU,exports,2026-Q3,63.39
 product,computer_units_other,option1,US,exports,2026-Q3,24.02
 product,computer_units_other,option1,East Asia,exports,2026-Q3,44.55
 product,computer_units_other,option1,Rest of world,exports,2026-Q3,12.46
@@ -3927,7 +3927,7 @@ product,computer_units_other,option1,EU,imports,2026-Q2,147.43
 product,computer_units_other,option1,US,imports,2026-Q2,16.44
 product,computer_units_other,option1,East Asia,imports,2026-Q2,57.45
 product,computer_units_other,option1,Rest of world,imports,2026-Q2,38.7
-product,computer_units_other,option1,EU,imports,2026-Q3,149.02
+product,computer_units_other,option1,EU,imports,2026-Q3,149.5
 product,computer_units_other,option1,US,imports,2026-Q3,22.09
 product,computer_units_other,option1,East Asia,imports,2026-Q3,43.98
 product,computer_units_other,option1,Rest of world,imports,2026-Q3,46.82
@@ -4099,10 +4099,10 @@ product,computer_units_other,option1-origin,EU,imports,2026-Q2,110.84
 product,computer_units_other,option1-origin,US,imports,2026-Q2,17.67
 product,computer_units_other,option1-origin,East Asia,imports,2026-Q2,84.46
 product,computer_units_other,option1-origin,Rest of world,imports,2026-Q2,47.05
-product,computer_units_other,option1-origin,EU,imports,2026-Q3,94.89
+product,computer_units_other,option1-origin,EU,imports,2026-Q3,95.0
 product,computer_units_other,option1-origin,US,imports,2026-Q3,24.0
-product,computer_units_other,option1-origin,East Asia,imports,2026-Q3,83.08
-product,computer_units_other,option1-origin,Rest of world,imports,2026-Q3,59.93
+product,computer_units_other,option1-origin,East Asia,imports,2026-Q3,83.43
+product,computer_units_other,option1-origin,Rest of world,imports,2026-Q3,59.94
 product,storage,option1,EU,exports,2016-Q1,99.46
 product,storage,option1,US,exports,2016-Q1,10.71
 product,storage,option1,East Asia,exports,2016-Q1,8.43
@@ -4951,15 +4951,15 @@ product,computer_assemblies,option1,EU,imports,2025-Q4,122.17
 product,computer_assemblies,option1,US,imports,2025-Q4,60.63
 product,computer_assemblies,option1,East Asia,imports,2025-Q4,145.72
 product,computer_assemblies,option1,Rest of world,imports,2025-Q4,30.01
-product,computer_assemblies,option1,EU,imports,2026-Q1,120.75
+product,computer_assemblies,option1,EU,imports,2026-Q1,121.04
 product,computer_assemblies,option1,US,imports,2026-Q1,44.23
 product,computer_assemblies,option1,East Asia,imports,2026-Q1,169.6
 product,computer_assemblies,option1,Rest of world,imports,2026-Q1,36.61
-product,computer_assemblies,option1,EU,imports,2026-Q2,187.2
+product,computer_assemblies,option1,EU,imports,2026-Q2,187.31
 product,computer_assemblies,option1,US,imports,2026-Q2,54.93
 product,computer_assemblies,option1,East Asia,imports,2026-Q2,135.28
 product,computer_assemblies,option1,Rest of world,imports,2026-Q2,38.47
-product,computer_assemblies,option1,EU,imports,2026-Q3,167.15
+product,computer_assemblies,option1,EU,imports,2026-Q3,167.26
 product,computer_assemblies,option1,US,imports,2026-Q3,65.89
 product,computer_assemblies,option1,East Asia,imports,2026-Q3,224.42
 product,computer_assemblies,option1,Rest of world,imports,2026-Q3,55.97
@@ -5123,18 +5123,18 @@ product,computer_assemblies,option1-origin,EU,imports,2025-Q4,63.82
 product,computer_assemblies,option1-origin,US,imports,2025-Q4,61.51
 product,computer_assemblies,option1-origin,East Asia,imports,2025-Q4,178.18
 product,computer_assemblies,option1-origin,Rest of world,imports,2025-Q4,55.02
-product,computer_assemblies,option1-origin,EU,imports,2026-Q1,65.07
+product,computer_assemblies,option1-origin,EU,imports,2026-Q1,65.1
 product,computer_assemblies,option1-origin,US,imports,2026-Q1,45.11
-product,computer_assemblies,option1-origin,East Asia,imports,2026-Q1,200.95
-product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q1,60.06
-product,computer_assemblies,option1-origin,EU,imports,2026-Q2,73.43
+product,computer_assemblies,option1-origin,East Asia,imports,2026-Q1,201.07
+product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q1,60.2
+product,computer_assemblies,option1-origin,EU,imports,2026-Q2,73.44
 product,computer_assemblies,option1-origin,US,imports,2026-Q2,55.97
-product,computer_assemblies,option1-origin,East Asia,imports,2026-Q2,192.76
-product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q2,93.71
-product,computer_assemblies,option1-origin,EU,imports,2026-Q3,78.11
+product,computer_assemblies,option1-origin,East Asia,imports,2026-Q2,192.81
+product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q2,93.77
+product,computer_assemblies,option1-origin,EU,imports,2026-Q3,78.12
 product,computer_assemblies,option1-origin,US,imports,2026-Q3,67.04
-product,computer_assemblies,option1-origin,East Asia,imports,2026-Q3,272.22
-product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q3,96.07
+product,computer_assemblies,option1-origin,East Asia,imports,2026-Q3,272.26
+product,computer_assemblies,option1-origin,Rest of world,imports,2026-Q3,96.12
 product,laptops_tablets,option1,EU,exports,2016-Q1,106.43
 product,laptops_tablets,option1,US,exports,2016-Q1,4.61
 product,laptops_tablets,option1,East Asia,exports,2016-Q1,12.44
@@ -6735,7 +6735,7 @@ product,network_equipment,option1,EU,imports,2026-Q2,1144.91
 product,network_equipment,option1,US,imports,2026-Q2,208.39
 product,network_equipment,option1,East Asia,imports,2026-Q2,362.95
 product,network_equipment,option1,Rest of world,imports,2026-Q2,273.46
-product,network_equipment,option1,EU,imports,2026-Q3,1235.23
+product,network_equipment,option1,EU,imports,2026-Q3,1235.58
 product,network_equipment,option1,US,imports,2026-Q3,231.01
 product,network_equipment,option1,East Asia,imports,2026-Q3,398.67
 product,network_equipment,option1,Rest of world,imports,2026-Q3,345.62
@@ -6907,8 +6907,8 @@ product,network_equipment,option1-origin,EU,imports,2026-Q2,522.75
 product,network_equipment,option1-origin,US,imports,2026-Q2,264.23
 product,network_equipment,option1-origin,East Asia,imports,2026-Q2,639.18
 product,network_equipment,option1-origin,Rest of world,imports,2026-Q2,563.55
-product,network_equipment,option1-origin,EU,imports,2026-Q3,570.83
-product,network_equipment,option1-origin,US,imports,2026-Q3,291.3
+product,network_equipment,option1-origin,EU,imports,2026-Q3,571.18
+product,network_equipment,option1-origin,US,imports,2026-Q3,291.31
 product,network_equipment,option1-origin,East Asia,imports,2026-Q3,694.06
 product,network_equipment,option1-origin,Rest of world,imports,2026-Q3,654.34
 product,sensors,option1,EU,exports,2022-Q1,1.72
@@ -9027,7 +9027,7 @@ product,medical_diagnostics,option1,EU,imports,2026-Q2,173.64
 product,medical_diagnostics,option1,US,imports,2026-Q2,13.74
 product,medical_diagnostics,option1,East Asia,imports,2026-Q2,12.27
 product,medical_diagnostics,option1,Rest of world,imports,2026-Q2,16.87
-product,medical_diagnostics,option1,EU,imports,2026-Q3,189.69
+product,medical_diagnostics,option1,EU,imports,2026-Q3,189.89
 product,medical_diagnostics,option1,US,imports,2026-Q3,7.39
 product,medical_diagnostics,option1,East Asia,imports,2026-Q3,11.03
 product,medical_diagnostics,option1,Rest of world,imports,2026-Q3,17.18
@@ -9199,7 +9199,7 @@ product,medical_diagnostics,option1-origin,EU,imports,2026-Q2,173.64
 product,medical_diagnostics,option1-origin,US,imports,2026-Q2,13.74
 product,medical_diagnostics,option1-origin,East Asia,imports,2026-Q2,12.27
 product,medical_diagnostics,option1-origin,Rest of world,imports,2026-Q2,16.87
-product,medical_diagnostics,option1-origin,EU,imports,2026-Q3,189.69
+product,medical_diagnostics,option1-origin,EU,imports,2026-Q3,189.89
 product,medical_diagnostics,option1-origin,US,imports,2026-Q3,7.39
 product,medical_diagnostics,option1-origin,East Asia,imports,2026-Q3,11.03
 product,medical_diagnostics,option1-origin,Rest of world,imports,2026-Q3,17.18
@@ -9371,7 +9371,7 @@ product,vacuum_cleaners,option1,EU,exports,2026-Q2,14.75
 product,vacuum_cleaners,option1,US,exports,2026-Q2,0.06
 product,vacuum_cleaners,option1,East Asia,exports,2026-Q2,0.04
 product,vacuum_cleaners,option1,Rest of world,exports,2026-Q2,1.95
-product,vacuum_cleaners,option1,EU,exports,2026-Q3,14.83
+product,vacuum_cleaners,option1,EU,exports,2026-Q3,14.84
 product,vacuum_cleaners,option1,US,exports,2026-Q3,0.06
 product,vacuum_cleaners,option1,East Asia,exports,2026-Q3,0.13
 product,vacuum_cleaners,option1,Rest of world,exports,2026-Q3,1.64
@@ -10859,7 +10859,7 @@ product,imf_hardware,option1,EU,exports,2026-Q2,980.18
 product,imf_hardware,option1,US,exports,2026-Q2,211.3
 product,imf_hardware,option1,East Asia,exports,2026-Q2,333.71
 product,imf_hardware,option1,Rest of world,exports,2026-Q2,422.64
-product,imf_hardware,option1,EU,exports,2026-Q3,788.11
+product,imf_hardware,option1,EU,exports,2026-Q3,788.35
 product,imf_hardware,option1,US,exports,2026-Q3,373.69
 product,imf_hardware,option1,East Asia,exports,2026-Q3,363.32
 product,imf_hardware,option1,Rest of world,exports,2026-Q3,394.66
@@ -11023,15 +11023,15 @@ product,imf_hardware,option1,EU,imports,2025-Q4,1172.44
 product,imf_hardware,option1,US,imports,2025-Q4,419.03
 product,imf_hardware,option1,East Asia,imports,2025-Q4,532.68
 product,imf_hardware,option1,Rest of world,imports,2025-Q4,593.17
-product,imf_hardware,option1,EU,imports,2026-Q1,2116.02
+product,imf_hardware,option1,EU,imports,2026-Q1,2116.31
 product,imf_hardware,option1,US,imports,2026-Q1,314.65
 product,imf_hardware,option1,East Asia,imports,2026-Q1,481.36
 product,imf_hardware,option1,Rest of world,imports,2026-Q1,207.69
-product,imf_hardware,option1,EU,imports,2026-Q2,2427.61
+product,imf_hardware,option1,EU,imports,2026-Q2,2427.72
 product,imf_hardware,option1,US,imports,2026-Q2,254.04
 product,imf_hardware,option1,East Asia,imports,2026-Q2,493.37
 product,imf_hardware,option1,Rest of world,imports,2026-Q2,513.23
-product,imf_hardware,option1,EU,imports,2026-Q3,2559.84
+product,imf_hardware,option1,EU,imports,2026-Q3,2560.43
 product,imf_hardware,option1,US,imports,2026-Q3,548.28
 product,imf_hardware,option1,East Asia,imports,2026-Q3,776.54
 product,imf_hardware,option1,Rest of world,imports,2026-Q3,397.5
@@ -11195,15 +11195,15 @@ product,imf_hardware,option1-origin,EU,imports,2025-Q4,835.55
 product,imf_hardware,option1-origin,US,imports,2025-Q4,471.84
 product,imf_hardware,option1-origin,East Asia,imports,2025-Q4,673.69
 product,imf_hardware,option1-origin,Rest of world,imports,2025-Q4,736.23
-product,imf_hardware,option1-origin,EU,imports,2026-Q1,1330.69
+product,imf_hardware,option1-origin,EU,imports,2026-Q1,1330.72
 product,imf_hardware,option1-origin,US,imports,2026-Q1,405.45
-product,imf_hardware,option1-origin,East Asia,imports,2026-Q1,784.8
-product,imf_hardware,option1-origin,Rest of world,imports,2026-Q1,598.79
-product,imf_hardware,option1-origin,EU,imports,2026-Q2,1438.03
+product,imf_hardware,option1-origin,East Asia,imports,2026-Q1,784.92
+product,imf_hardware,option1-origin,Rest of world,imports,2026-Q1,598.93
+product,imf_hardware,option1-origin,EU,imports,2026-Q2,1438.04
 product,imf_hardware,option1-origin,US,imports,2026-Q2,376.52
-product,imf_hardware,option1-origin,East Asia,imports,2026-Q2,874.25
-product,imf_hardware,option1-origin,Rest of world,imports,2026-Q2,999.46
-product,imf_hardware,option1-origin,EU,imports,2026-Q3,1790.04
-product,imf_hardware,option1-origin,US,imports,2026-Q3,677.38
-product,imf_hardware,option1-origin,East Asia,imports,2026-Q3,1078.09
-product,imf_hardware,option1-origin,Rest of world,imports,2026-Q3,736.65
+product,imf_hardware,option1-origin,East Asia,imports,2026-Q2,874.3
+product,imf_hardware,option1-origin,Rest of world,imports,2026-Q2,999.51
+product,imf_hardware,option1-origin,EU,imports,2026-Q3,1790.16
+product,imf_hardware,option1-origin,US,imports,2026-Q3,677.39
+product,imf_hardware,option1-origin,East Asia,imports,2026-Q3,1078.49
+product,imf_hardware,option1-origin,Rest of world,imports,2026-Q3,736.71

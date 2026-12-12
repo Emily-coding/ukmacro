@@ -41,7 +41,7 @@ chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2025-
 chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2025-Q4,25.41,0.0,48893.0,
 chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2026-Q1,25.05,0.0,46038.0,
 chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2026-Q2,34.23,0.0,39657.0,
-chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2026-Q3,35.56,0.0,53252.0,
+chips_processors,Processors and controllers (chips),26.1,854231,EU,exports,2026-Q3,35.56,0.0,53253.0,
 chips_processors,Processors and controllers (chips),26.1,854231,EU,imports,2016-Q1,83.72,0.0,800041.0,
 chips_processors,Processors and controllers (chips),26.1,854231,EU,imports,2016-Q2,85.8,0.0,911325.0,
 chips_processors,Processors and controllers (chips),26.1,854231,EU,imports,2016-Q3,93.85,0.0,804905.0,
@@ -256,7 +256,7 @@ chips_memory,Memory chips,26.1,854232,EU,imports,2025-Q3,18.31,3603761.0,38814.0
 chips_memory,Memory chips,26.1,854232,EU,imports,2025-Q4,23.09,2650447.0,35559.0,8.71
 chips_memory,Memory chips,26.1,854232,EU,imports,2026-Q1,42.69,4712369.0,32772.0,9.06
 chips_memory,Memory chips,26.1,854232,EU,imports,2026-Q2,50.96,4431578.0,39751.0,11.5
-chips_memory,Memory chips,26.1,854232,EU,imports,2026-Q3,64.96,4183352.0,41444.0,15.53
+chips_memory,Memory chips,26.1,854232,EU,imports,2026-Q3,64.96,4183352.0,41445.0,15.53
 chips_memory,Memory chips,26.1,854232,NonEU,exports,2016-Q1,2.62,1038009.0,11614.0,2.52
 chips_memory,Memory chips,26.1,854232,NonEU,exports,2016-Q2,3.02,1724288.0,10609.0,1.75
 chips_memory,Memory chips,26.1,854232,NonEU,exports,2016-Q3,3.22,649921.0,11053.0,4.95
@@ -729,7 +729,7 @@ computer_systems,Computer systems,26.2,847149,EU,exports,2025-Q3,42.03,56675.0,3
 computer_systems,Computer systems,26.2,847149,EU,exports,2025-Q4,40.71,64319.0,372069.0,632.9
 computer_systems,Computer systems,26.2,847149,EU,exports,2026-Q1,34.0,84797.0,426822.0,400.94
 computer_systems,Computer systems,26.2,847149,EU,exports,2026-Q2,37.78,86741.0,533360.0,435.49
-computer_systems,Computer systems,26.2,847149,EU,exports,2026-Q3,42.11,138920.0,369240.0,303.1
+computer_systems,Computer systems,26.2,847149,EU,exports,2026-Q3,42.19,138965.0,370410.0,303.58
 computer_systems,Computer systems,26.2,847149,EU,imports,2016-Q1,134.61,230837.0,3513520.0,583.14
 computer_systems,Computer systems,26.2,847149,EU,imports,2016-Q2,132.18,191014.0,2782704.0,691.97
 computer_systems,Computer systems,26.2,847149,EU,imports,2016-Q3,166.88,272758.0,3935819.0,611.83
@@ -772,7 +772,7 @@ computer_systems,Computer systems,26.2,847149,EU,imports,2025-Q3,66.54,127030.0,
 computer_systems,Computer systems,26.2,847149,EU,imports,2025-Q4,73.35,98068.0,495880.0,747.95
 computer_systems,Computer systems,26.2,847149,EU,imports,2026-Q1,95.04,166348.0,498384.0,571.34
 computer_systems,Computer systems,26.2,847149,EU,imports,2026-Q2,79.01,71278.0,568539.0,1108.54
-computer_systems,Computer systems,26.2,847149,EU,imports,2026-Q3,77.46,51563.0,418617.0,1502.3
+computer_systems,Computer systems,26.2,847149,EU,imports,2026-Q3,77.52,51565.0,418636.0,1503.42
 computer_systems,Computer systems,26.2,847149,NonEU,exports,2016-Q1,14.75,99813.0,214933.0,147.8
 computer_systems,Computer systems,26.2,847149,NonEU,exports,2016-Q2,18.68,101706.0,285103.0,183.7
 computer_systems,Computer systems,26.2,847149,NonEU,exports,2016-Q3,19.62,99374.0,235137.0,197.42
@@ -901,7 +901,7 @@ computer_units_other,Other computer units (incl. accelerator units),26.2,847180,
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,exports,2025-Q4,43.96,330323.0,277687.0,133.07
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,exports,2026-Q1,46.95,301431.0,227128.0,155.76
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,exports,2026-Q2,50.48,261685.0,208899.0,192.91
-computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,exports,2026-Q3,63.16,304948.0,205485.0,207.11
+computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,exports,2026-Q3,63.39,304950.0,205801.0,207.87
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2016-Q1,48.87,839730.0,541920.0,58.2
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2016-Q2,48.84,1495226.0,1838751.0,32.67
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2016-Q3,50.46,965976.0,1666536.0,52.24
@@ -944,7 +944,7 @@ computer_units_other,Other computer units (incl. accelerator units),26.2,847180,
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2025-Q4,119.62,480666.0,618754.0,248.86
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2026-Q1,133.73,463526.0,539371.0,288.51
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2026-Q2,147.43,365894.0,460447.0,402.94
-computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2026-Q3,149.02,437924.0,553865.0,340.28
+computer_units_other,Other computer units (incl. accelerator units),26.2,847180,EU,imports,2026-Q3,149.5,437927.0,555642.0,341.37
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,NonEU,exports,2016-Q1,58.13,128247.0,276895.0,453.26
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,NonEU,exports,2016-Q2,86.05,159667.0,297497.0,538.94
 computer_units_other,Other computer units (incl. accelerator units),26.2,847180,NonEU,exports,2016-Q3,64.26,213148.0,291950.0,301.48
@@ -1245,7 +1245,7 @@ computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,8
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,exports,2025-Q4,153.18,0.0,377335.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,exports,2026-Q1,172.83,0.0,313617.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,exports,2026-Q2,141.74,0.0,271929.0,
-computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,exports,2026-Q3,180.01,0.0,270112.0,
+computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,exports,2026-Q3,180.01,0.0,270187.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2016-Q1,161.99,0.0,1461869.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2016-Q2,139.61,0.0,1389011.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2016-Q3,170.65,0.0,2393683.0,
@@ -1286,9 +1286,9 @@ computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,8
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2025-Q2,119.85,0.0,1055748.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2025-Q3,112.78,0.0,1130155.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2025-Q4,122.17,0.0,1026137.0,
-computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q1,120.75,0.0,855027.0,
-computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q2,187.2,0.0,791718.0,
-computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q3,167.15,0.0,909755.0,
+computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q1,121.04,0.0,855342.0,
+computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q2,187.31,0.0,792033.0,
+computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,EU,imports,2026-Q3,167.26,0.0,910040.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,NonEU,exports,2016-Q1,47.35,0.0,1034501.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,NonEU,exports,2016-Q2,50.35,0.0,884035.0,
 computer_assemblies,Computer electronic assemblies (incl. graphics cards),26.2,847330,NonEU,exports,2016-Q3,66.31,0.0,690974.0,
@@ -1460,7 +1460,7 @@ laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2025-Q3,328.53,101357
 laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2025-Q4,280.11,842906.0,1563144.0,332.32
 laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2026-Q1,338.01,720053.0,1468430.0,469.42
 laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2026-Q2,409.87,1421213.0,1854872.0,288.4
-laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2026-Q3,395.54,805137.0,1566678.0,491.27
+laptops_tablets,Laptops and tablets,26.2,847130,EU,imports,2026-Q3,395.54,805138.0,1566683.0,491.27
 laptops_tablets,Laptops and tablets,26.2,847130,NonEU,exports,2016-Q1,34.31,202169.0,870507.0,169.72
 laptops_tablets,Laptops and tablets,26.2,847130,NonEU,exports,2016-Q2,36.07,381686.0,1150653.0,94.5
 laptops_tablets,Laptops and tablets,26.2,847130,NonEU,exports,2016-Q3,45.31,307760.0,1359645.0,147.22
@@ -1880,7 +1880,7 @@ network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports
 network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports,2025-Q4,987.18,0.0,4847261.0,
 network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports,2026-Q1,1057.11,0.0,5083063.0,
 network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports,2026-Q2,1144.91,0.0,4850206.0,
-network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports,2026-Q3,1235.23,0.0,6298867.0,
+network_equipment,"Network equipment (switches, routers)",26.3,851762,EU,imports,2026-Q3,1235.58,0.0,6303110.0,
 network_equipment,"Network equipment (switches, routers)",26.3,851762,NonEU,exports,2016-Q1,163.13,0.0,468513.0,
 network_equipment,"Network equipment (switches, routers)",26.3,851762,NonEU,exports,2016-Q2,151.75,0.0,486799.0,
 network_equipment,"Network equipment (switches, routers)",26.3,851762,NonEU,exports,2016-Q3,178.74,0.0,613078.0,
@@ -2644,7 +2644,7 @@ medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 9
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,EU,imports,2025-Q4,171.76,2731.0,1020314.0,62891.78
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,EU,imports,2026-Q1,230.86,1771.0,1155965.0,130353.64
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,EU,imports,2026-Q2,173.64,1092.0,717911.0,159011.35
-medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,EU,imports,2026-Q3,189.69,1106.0,884718.0,171512.32
+medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,EU,imports,2026-Q3,189.89,1106.0,884811.0,171689.6
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,NonEU,exports,2016-Q1,74.16,3432.0,669022.0,21609.28
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,NonEU,exports,2016-Q2,76.14,2809.0,808701.0,27104.43
 medical_diagnostics,Electro-diagnostic and medical X-ray equipment,26.6,901819 902214,NonEU,exports,2016-Q3,74.33,2339.0,683942.0,31777.49
@@ -2773,7 +2773,7 @@ vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2025-Q3,1
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2025-Q4,18.42,186856.0,1272192.0,98.6
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2026-Q1,12.69,130196.0,884582.0,97.43
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2026-Q2,14.75,150346.0,1091184.0,98.12
-vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2026-Q3,14.83,135202.0,965010.0,109.69
+vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,exports,2026-Q3,14.84,135285.0,965512.0,109.69
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,imports,2016-Q1,11.6,191410.0,975075.0,60.6
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,imports,2016-Q2,13.65,192706.0,1065669.0,70.81
 vacuum_cleaners,Vacuum cleaners (incl. robotic),27.5,850811,EU,imports,2016-Q3,12.82,184979.0,1152370.0,69.29
