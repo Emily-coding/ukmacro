@@ -5526,7 +5526,7 @@
 "stored": "2026-10-08"
 },
 "gdp-monthly/gva": {
-"next_release": "2026-12-11",
+"next_release": "2027-01-15",
 "obs": [
 [
 "1997-01",
@@ -6955,9 +6955,13 @@
 [
 "2026-09",
 103.3
+],
+[
+"2026-10",
+103.3
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ecy2/mgdp",
-"stored": "2026-11-12"
+"stored": "2026-12-12"
 }
 }
