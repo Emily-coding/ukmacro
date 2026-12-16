@@ -1,6 +1,6 @@
 {
 "lm-rates/employment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-02",
@@ -2669,13 +2669,17 @@
 [
 "2026-08",
 75.4
+],
+[
+"2026-09",
+75.3
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-16"
 },
 "lm-rates/inactivity": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-02",
@@ -5344,13 +5348,17 @@
 [
 "2026-08",
 20.8
+],
+[
+"2026-09",
+20.9
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-16"
 },
 "pay-growth/awe_total": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-03",
@@ -6578,11 +6586,15 @@
 ],
 [
 "2026-09",
-3.6
+3.7
+],
+[
+"2026-10",
+3.3
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-16"
 },
 "unemployment-g7/can": {
 "obs": [
@@ -9255,7 +9267,7 @@
 "stored": "2026-12-07"
 },
 "unemployment/unemployment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-02",
@@ -11924,13 +11936,17 @@
 [
 "2026-08",
 4.6
+],
+[
+"2026-09",
+4.7
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-16"
 },
 "vacancies/vacancies": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-05",
@@ -13106,7 +13122,7 @@
 ],
 [
 "2025-10",
-730.0
+732.0
 ],
 [
 "2025-11",
@@ -13142,18 +13158,22 @@
 ],
 [
 "2026-07",
-708.0
+707.0
 ],
 [
 "2026-08",
-697.0
+700.0
 ],
 [
 "2026-09",
-690.0
+695.0
+],
+[
+"2026-10",
+704.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-16"
 }
 }

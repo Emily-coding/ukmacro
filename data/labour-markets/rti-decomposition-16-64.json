@@ -136,14 +136,14 @@
   {
    "date": "2023-Q3",
    "composition": -0.09,
-   "within": 0.63,
-   "change": 0.54
+   "within": 0.64,
+   "change": 0.55
   },
   {
    "date": "2023-Q4",
    "composition": -0.09,
-   "within": 0.67,
-   "change": 0.58
+   "within": 0.68,
+   "change": 0.59
   },
   {
    "date": "2024-Q1",
@@ -160,25 +160,25 @@
   {
    "date": "2024-Q3",
    "composition": -0.09,
-   "within": 0.45,
+   "within": 0.46,
    "change": 0.36
   },
   {
    "date": "2024-Q4",
    "composition": -0.1,
-   "within": 0.43,
-   "change": 0.33
+   "within": 0.42,
+   "change": 0.32
   },
   {
    "date": "2025-Q1",
    "composition": -0.11,
    "within": 0.29,
-   "change": 0.19
+   "change": 0.18
   },
   {
    "date": "2025-Q2",
    "composition": -0.11,
-   "within": 0.17,
+   "within": 0.16,
    "change": 0.05
   },
   {
@@ -196,20 +196,20 @@
   {
    "date": "2026-Q1",
    "composition": -0.13,
-   "within": -0.12,
-   "change": -0.25
+   "within": -0.13,
+   "change": -0.26
   },
   {
    "date": "2026-Q2",
    "composition": -0.13,
-   "within": -0.23,
-   "change": -0.37
+   "within": -0.22,
+   "change": -0.36
   },
   {
    "date": "2026-Q3",
    "composition": -0.14,
-   "within": -0.38,
-   "change": -0.52
+   "within": -0.36,
+   "change": -0.51
   }
  ],
  "theme": "blue-amber",

@@ -137,7 +137,7 @@
    "date": "2023-Q3",
    "composition": -0.36,
    "within": 0.72,
-   "change": 0.36
+   "change": 0.37
   },
   {
    "date": "2023-Q4",
@@ -167,7 +167,7 @@
    "date": "2024-Q4",
    "composition": -0.52,
    "within": 0.64,
-   "change": 0.12
+   "change": 0.11
   },
   {
    "date": "2025-Q1",
@@ -184,7 +184,7 @@
   {
    "date": "2025-Q3",
    "composition": -0.67,
-   "within": 0.39,
+   "within": 0.4,
    "change": -0.27
   },
   {
@@ -208,8 +208,8 @@
   {
    "date": "2026-Q3",
    "composition": -0.86,
-   "within": 0.1,
-   "change": -0.76
+   "within": 0.11,
+   "change": -0.75
   }
  ],
  "theme": "blue-amber",

@@ -12,12 +12,12 @@
    "key": "awe_total",
    "label": "Total pay",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms"
   }
  ],
- "data_through": "2026-09",
- "next_release": "2026-12-15",
+ "data_through": "2026-10",
+ "next_release": "2027-01-19",
  "status": "ok",
  "data": [
   {
@@ -582,7 +582,11 @@
   },
   {
    "date": "2026-09",
-   "awe_total": 3.6
+   "awe_total": 3.7
+  },
+  {
+   "date": "2026-10",
+   "awe_total": 3.3
   }
  ],
  "theme": "blue-amber",
