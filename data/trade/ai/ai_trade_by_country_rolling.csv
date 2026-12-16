@@ -1383,17 +1383,17 @@ product,total,option1-origin,EU,imports,2023-Q1,1986.0,7576.8
 product,total,option1-origin,EU,imports,2023-Q2,1792.9,7638.5
 product,total,option1-origin,EU,imports,2023-Q3,1744.4,7437.2
 product,total,option1-origin,EU,imports,2023-Q4,1798.7,7321.9
-product,total,option1-origin,EU,imports,2024-Q1,1758.2,7094.2
-product,total,option1-origin,EU,imports,2024-Q2,1721.3,7022.6
-product,total,option1-origin,EU,imports,2024-Q3,1872.1,7150.3
-product,total,option1-origin,EU,imports,2024-Q4,1802.3,7153.9
-product,total,option1-origin,EU,imports,2025-Q1,2426.2,7821.8
-product,total,option1-origin,EU,imports,2025-Q2,1844.2,7944.8
-product,total,option1-origin,EU,imports,2025-Q3,1972.9,8045.6
-product,total,option1-origin,EU,imports,2025-Q4,1962.2,8205.4
-product,total,option1-origin,EU,imports,2026-Q1,2666.4,8445.6
-product,total,option1-origin,EU,imports,2026-Q2,2683.7,9285.1
-product,total,option1-origin,EU,imports,2026-Q3,3126.6,10438.8
+product,total,option1-origin,EU,imports,2024-Q1,1758.6,7094.6
+product,total,option1-origin,EU,imports,2024-Q2,1721.7,7023.4
+product,total,option1-origin,EU,imports,2024-Q3,1872.6,7151.6
+product,total,option1-origin,EU,imports,2024-Q4,1802.7,7155.6
+product,total,option1-origin,EU,imports,2025-Q1,2424.9,7821.8
+product,total,option1-origin,EU,imports,2025-Q2,1843.0,7943.2
+product,total,option1-origin,EU,imports,2025-Q3,1971.7,8042.3
+product,total,option1-origin,EU,imports,2025-Q4,1961.0,8200.6
+product,total,option1-origin,EU,imports,2026-Q1,2665.2,8440.9
+product,total,option1-origin,EU,imports,2026-Q2,2682.4,9280.3
+product,total,option1-origin,EU,imports,2026-Q3,3125.2,10433.8
 product,total,option1-origin,US,imports,2016-Q1,423.9,
 product,total,option1-origin,US,imports,2016-Q2,411.1,
 product,total,option1-origin,US,imports,2016-Q3,404.3,
@@ -1426,17 +1426,17 @@ product,total,option1-origin,US,imports,2023-Q1,735.5,2516.4
 product,total,option1-origin,US,imports,2023-Q2,645.8,2615.5
 product,total,option1-origin,US,imports,2023-Q3,597.9,2634.8
 product,total,option1-origin,US,imports,2023-Q4,561.6,2540.8
-product,total,option1-origin,US,imports,2024-Q1,566.4,2371.7
-product,total,option1-origin,US,imports,2024-Q2,498.1,2224.1
-product,total,option1-origin,US,imports,2024-Q3,770.4,2396.6
-product,total,option1-origin,US,imports,2024-Q4,888.8,2723.8
-product,total,option1-origin,US,imports,2025-Q1,942.7,3100.1
-product,total,option1-origin,US,imports,2025-Q2,856.9,3458.9
-product,total,option1-origin,US,imports,2025-Q3,1090.1,3778.6
-product,total,option1-origin,US,imports,2025-Q4,886.1,3775.9
-product,total,option1-origin,US,imports,2026-Q1,874.5,3707.6
-product,total,option1-origin,US,imports,2026-Q2,808.8,3659.5
-product,total,option1-origin,US,imports,2026-Q3,1107.0,3676.3
+product,total,option1-origin,US,imports,2024-Q1,566.4,2371.6
+product,total,option1-origin,US,imports,2024-Q2,498.1,2224.0
+product,total,option1-origin,US,imports,2024-Q3,770.4,2396.4
+product,total,option1-origin,US,imports,2024-Q4,888.8,2723.6
+product,total,option1-origin,US,imports,2025-Q1,943.5,3100.7
+product,total,option1-origin,US,imports,2025-Q2,857.5,3460.1
+product,total,option1-origin,US,imports,2025-Q3,1090.8,3780.5
+product,total,option1-origin,US,imports,2025-Q4,886.4,3778.1
+product,total,option1-origin,US,imports,2026-Q1,874.9,3709.5
+product,total,option1-origin,US,imports,2026-Q2,809.4,3661.3
+product,total,option1-origin,US,imports,2026-Q3,1107.7,3678.3
 product,total,option1-origin,East Asia,imports,2016-Q1,2524.5,
 product,total,option1-origin,East Asia,imports,2016-Q2,2645.1,
 product,total,option1-origin,East Asia,imports,2016-Q3,3310.8,
@@ -1469,17 +1469,17 @@ product,total,option1-origin,East Asia,imports,2023-Q1,4321.7,20321.9
 product,total,option1-origin,East Asia,imports,2023-Q2,3969.2,19528.6
 product,total,option1-origin,East Asia,imports,2023-Q3,4153.7,18222.2
 product,total,option1-origin,East Asia,imports,2023-Q4,5672.8,18117.4
-product,total,option1-origin,East Asia,imports,2024-Q1,3902.4,17698.1
-product,total,option1-origin,East Asia,imports,2024-Q2,3837.9,17566.8
-product,total,option1-origin,East Asia,imports,2024-Q3,3380.1,16793.2
-product,total,option1-origin,East Asia,imports,2024-Q4,4968.4,16088.8
-product,total,option1-origin,East Asia,imports,2025-Q1,3578.9,15765.2
-product,total,option1-origin,East Asia,imports,2025-Q2,3718.9,15646.2
-product,total,option1-origin,East Asia,imports,2025-Q3,3707.1,15973.2
-product,total,option1-origin,East Asia,imports,2025-Q4,5004.4,16009.1
-product,total,option1-origin,East Asia,imports,2026-Q1,4135.4,16565.6
-product,total,option1-origin,East Asia,imports,2026-Q2,4314.0,17160.8
-product,total,option1-origin,East Asia,imports,2026-Q3,4969.2,18422.9
+product,total,option1-origin,East Asia,imports,2024-Q1,3902.2,17697.8
+product,total,option1-origin,East Asia,imports,2024-Q2,3837.7,17566.3
+product,total,option1-origin,East Asia,imports,2024-Q3,3379.8,16792.5
+product,total,option1-origin,East Asia,imports,2024-Q4,4968.2,16087.9
+product,total,option1-origin,East Asia,imports,2025-Q1,3579.7,15765.4
+product,total,option1-origin,East Asia,imports,2025-Q2,3719.6,15647.3
+product,total,option1-origin,East Asia,imports,2025-Q3,3707.8,15975.3
+product,total,option1-origin,East Asia,imports,2025-Q4,5005.3,16012.5
+product,total,option1-origin,East Asia,imports,2026-Q1,4136.3,16569.0
+product,total,option1-origin,East Asia,imports,2026-Q2,4314.9,17164.3
+product,total,option1-origin,East Asia,imports,2026-Q3,4970.2,18426.7
 product,total,option1-origin,Rest of world,imports,2016-Q1,787.1,
 product,total,option1-origin,Rest of world,imports,2016-Q2,943.4,
 product,total,option1-origin,Rest of world,imports,2016-Q3,869.8,
@@ -1512,17 +1512,17 @@ product,total,option1-origin,Rest of world,imports,2023-Q1,1514.2,5188.4
 product,total,option1-origin,Rest of world,imports,2023-Q2,1307.1,5520.6
 product,total,option1-origin,Rest of world,imports,2023-Q3,1146.0,5389.4
 product,total,option1-origin,Rest of world,imports,2023-Q4,1164.8,5132.0
-product,total,option1-origin,Rest of world,imports,2024-Q1,1306.1,4923.9
-product,total,option1-origin,Rest of world,imports,2024-Q2,1215.0,4831.9
-product,total,option1-origin,Rest of world,imports,2024-Q3,1293.9,4979.8
-product,total,option1-origin,Rest of world,imports,2024-Q4,1803.6,5618.6
-product,total,option1-origin,Rest of world,imports,2025-Q1,1926.6,6239.1
-product,total,option1-origin,Rest of world,imports,2025-Q2,1560.5,6584.6
-product,total,option1-origin,Rest of world,imports,2025-Q3,2039.7,7330.4
-product,total,option1-origin,Rest of world,imports,2025-Q4,2264.0,7790.8
-product,total,option1-origin,Rest of world,imports,2026-Q1,1873.2,7737.3
-product,total,option1-origin,Rest of world,imports,2026-Q2,2412.7,8589.6
-product,total,option1-origin,Rest of world,imports,2026-Q3,2504.1,9053.9
+product,total,option1-origin,Rest of world,imports,2024-Q1,1306.0,4923.8
+product,total,option1-origin,Rest of world,imports,2024-Q2,1214.9,4831.6
+product,total,option1-origin,Rest of world,imports,2024-Q3,1293.7,4979.3
+product,total,option1-origin,Rest of world,imports,2024-Q4,1803.5,5618.0
+product,total,option1-origin,Rest of world,imports,2025-Q1,1926.3,6238.4
+product,total,option1-origin,Rest of world,imports,2025-Q2,1560.3,6583.8
+product,total,option1-origin,Rest of world,imports,2025-Q3,2039.5,7329.6
+product,total,option1-origin,Rest of world,imports,2025-Q4,2263.9,7790.0
+product,total,option1-origin,Rest of world,imports,2026-Q1,1873.1,7736.8
+product,total,option1-origin,Rest of world,imports,2026-Q2,2412.6,8589.0
+product,total,option1-origin,Rest of world,imports,2026-Q3,2503.8,9053.4
 product,imf-hardware,option1,EU,exports,2016-Q1,538.5,
 product,imf-hardware,option1,EU,exports,2016-Q2,530.0,
 product,imf-hardware,option1,EU,exports,2016-Q3,561.9,
@@ -1899,17 +1899,17 @@ product,imf-hardware,option1-origin,EU,imports,2023-Q1,845.4,3176.4
 product,imf-hardware,option1-origin,EU,imports,2023-Q2,724.2,3245.9
 product,imf-hardware,option1-origin,EU,imports,2023-Q3,719.7,3129.5
 product,imf-hardware,option1-origin,EU,imports,2023-Q4,784.2,3073.6
-product,imf-hardware,option1-origin,EU,imports,2024-Q1,717.5,2945.6
-product,imf-hardware,option1-origin,EU,imports,2024-Q2,744.0,2965.4
-product,imf-hardware,option1-origin,EU,imports,2024-Q3,895.9,3141.7
-product,imf-hardware,option1-origin,EU,imports,2024-Q4,775.2,3132.7
-product,imf-hardware,option1-origin,EU,imports,2025-Q1,972.5,3387.6
-product,imf-hardware,option1-origin,EU,imports,2025-Q2,828.3,3471.9
-product,imf-hardware,option1-origin,EU,imports,2025-Q3,850.6,3426.6
-product,imf-hardware,option1-origin,EU,imports,2025-Q4,835.5,3486.9
-product,imf-hardware,option1-origin,EU,imports,2026-Q1,1330.7,3845.2
-product,imf-hardware,option1-origin,EU,imports,2026-Q2,1438.0,4454.9
-product,imf-hardware,option1-origin,EU,imports,2026-Q3,1790.2,5394.5
+product,imf-hardware,option1-origin,EU,imports,2024-Q1,717.2,2945.3
+product,imf-hardware,option1-origin,EU,imports,2024-Q2,743.7,2964.9
+product,imf-hardware,option1-origin,EU,imports,2024-Q3,895.7,3140.9
+product,imf-hardware,option1-origin,EU,imports,2024-Q4,774.9,3131.6
+product,imf-hardware,option1-origin,EU,imports,2025-Q1,972.2,3386.6
+product,imf-hardware,option1-origin,EU,imports,2025-Q2,828.1,3471.0
+product,imf-hardware,option1-origin,EU,imports,2025-Q3,850.4,3425.7
+product,imf-hardware,option1-origin,EU,imports,2025-Q4,835.4,3486.2
+product,imf-hardware,option1-origin,EU,imports,2026-Q1,1330.6,3844.6
+product,imf-hardware,option1-origin,EU,imports,2026-Q2,1437.9,4454.3
+product,imf-hardware,option1-origin,EU,imports,2026-Q3,1789.9,5393.8
 product,imf-hardware,option1-origin,US,imports,2016-Q1,177.1,
 product,imf-hardware,option1-origin,US,imports,2016-Q2,194.3,
 product,imf-hardware,option1-origin,US,imports,2016-Q3,188.2,
@@ -1945,14 +1945,14 @@ product,imf-hardware,option1-origin,US,imports,2023-Q4,237.5,1128.4
 product,imf-hardware,option1-origin,US,imports,2024-Q1,217.5,1006.2
 product,imf-hardware,option1-origin,US,imports,2024-Q2,199.9,918.3
 product,imf-hardware,option1-origin,US,imports,2024-Q3,417.2,1072.1
-product,imf-hardware,option1-origin,US,imports,2024-Q4,525.7,1360.2
-product,imf-hardware,option1-origin,US,imports,2025-Q1,366.2,1509.0
-product,imf-hardware,option1-origin,US,imports,2025-Q2,458.0,1767.1
-product,imf-hardware,option1-origin,US,imports,2025-Q3,696.2,2046.1
-product,imf-hardware,option1-origin,US,imports,2025-Q4,471.8,1992.3
-product,imf-hardware,option1-origin,US,imports,2026-Q1,405.4,2031.5
-product,imf-hardware,option1-origin,US,imports,2026-Q2,376.5,1950.0
-product,imf-hardware,option1-origin,US,imports,2026-Q3,677.4,1931.2
+product,imf-hardware,option1-origin,US,imports,2024-Q4,525.7,1360.3
+product,imf-hardware,option1-origin,US,imports,2025-Q1,366.9,1509.7
+product,imf-hardware,option1-origin,US,imports,2025-Q2,458.6,1768.4
+product,imf-hardware,option1-origin,US,imports,2025-Q3,696.8,2048.0
+product,imf-hardware,option1-origin,US,imports,2025-Q4,472.1,1994.4
+product,imf-hardware,option1-origin,US,imports,2026-Q1,405.8,2033.2
+product,imf-hardware,option1-origin,US,imports,2026-Q2,377.0,1951.7
+product,imf-hardware,option1-origin,US,imports,2026-Q3,678.0,1932.9
 product,imf-hardware,option1-origin,East Asia,imports,2016-Q1,434.6,
 product,imf-hardware,option1-origin,East Asia,imports,2016-Q2,394.1,
 product,imf-hardware,option1-origin,East Asia,imports,2016-Q3,454.5,
@@ -1985,17 +1985,17 @@ product,imf-hardware,option1-origin,East Asia,imports,2023-Q1,563.5,2573.7
 product,imf-hardware,option1-origin,East Asia,imports,2023-Q2,502.2,2433.7
 product,imf-hardware,option1-origin,East Asia,imports,2023-Q3,566.5,2359.7
 product,imf-hardware,option1-origin,East Asia,imports,2023-Q4,630.4,2262.6
-product,imf-hardware,option1-origin,East Asia,imports,2024-Q1,449.7,2148.8
-product,imf-hardware,option1-origin,East Asia,imports,2024-Q2,399.0,2045.5
-product,imf-hardware,option1-origin,East Asia,imports,2024-Q3,479.5,1958.6
-product,imf-hardware,option1-origin,East Asia,imports,2024-Q4,540.2,1868.4
-product,imf-hardware,option1-origin,East Asia,imports,2025-Q1,587.6,2006.3
-product,imf-hardware,option1-origin,East Asia,imports,2025-Q2,578.8,2186.2
-product,imf-hardware,option1-origin,East Asia,imports,2025-Q3,622.9,2329.5
-product,imf-hardware,option1-origin,East Asia,imports,2025-Q4,673.7,2463.0
-product,imf-hardware,option1-origin,East Asia,imports,2026-Q1,784.9,2660.3
-product,imf-hardware,option1-origin,East Asia,imports,2026-Q2,874.3,2955.8
-product,imf-hardware,option1-origin,East Asia,imports,2026-Q3,1078.5,3411.4
+product,imf-hardware,option1-origin,East Asia,imports,2024-Q1,449.8,2149.0
+product,imf-hardware,option1-origin,East Asia,imports,2024-Q2,399.1,2045.9
+product,imf-hardware,option1-origin,East Asia,imports,2024-Q3,479.6,1959.0
+product,imf-hardware,option1-origin,East Asia,imports,2024-Q4,540.4,1869.0
+product,imf-hardware,option1-origin,East Asia,imports,2025-Q1,587.4,2006.5
+product,imf-hardware,option1-origin,East Asia,imports,2025-Q2,578.7,2186.1
+product,imf-hardware,option1-origin,East Asia,imports,2025-Q3,622.7,2329.2
+product,imf-hardware,option1-origin,East Asia,imports,2025-Q4,673.7,2462.5
+product,imf-hardware,option1-origin,East Asia,imports,2026-Q1,784.9,2660.0
+product,imf-hardware,option1-origin,East Asia,imports,2026-Q2,874.2,2955.5
+product,imf-hardware,option1-origin,East Asia,imports,2026-Q3,1078.3,3411.1
 product,imf-hardware,option1-origin,Rest of world,imports,2016-Q1,218.2,
 product,imf-hardware,option1-origin,Rest of world,imports,2016-Q2,211.7,
 product,imf-hardware,option1-origin,Rest of world,imports,2016-Q3,197.1,
@@ -2028,14 +2028,14 @@ product,imf-hardware,option1-origin,Rest of world,imports,2023-Q1,190.2,810.1
 product,imf-hardware,option1-origin,Rest of world,imports,2023-Q2,194.2,832.8
 product,imf-hardware,option1-origin,Rest of world,imports,2023-Q3,170.5,818.8
 product,imf-hardware,option1-origin,Rest of world,imports,2023-Q4,182.1,737.0
-product,imf-hardware,option1-origin,Rest of world,imports,2024-Q1,218.5,765.3
-product,imf-hardware,option1-origin,Rest of world,imports,2024-Q2,199.1,770.2
-product,imf-hardware,option1-origin,Rest of world,imports,2024-Q3,231.6,831.2
-product,imf-hardware,option1-origin,Rest of world,imports,2024-Q4,244.9,894.1
-product,imf-hardware,option1-origin,Rest of world,imports,2025-Q1,420.5,1096.1
-product,imf-hardware,option1-origin,Rest of world,imports,2025-Q2,390.5,1287.6
-product,imf-hardware,option1-origin,Rest of world,imports,2025-Q3,480.1,1536.1
-product,imf-hardware,option1-origin,Rest of world,imports,2025-Q4,736.2,2027.4
-product,imf-hardware,option1-origin,Rest of world,imports,2026-Q1,598.9,2205.8
-product,imf-hardware,option1-origin,Rest of world,imports,2026-Q2,999.5,2814.8
-product,imf-hardware,option1-origin,Rest of world,imports,2026-Q3,736.7,3071.4
+product,imf-hardware,option1-origin,Rest of world,imports,2024-Q1,218.7,765.4
+product,imf-hardware,option1-origin,Rest of world,imports,2024-Q2,199.2,770.4
+product,imf-hardware,option1-origin,Rest of world,imports,2024-Q3,231.7,831.6
+product,imf-hardware,option1-origin,Rest of world,imports,2024-Q4,245.1,894.6
+product,imf-hardware,option1-origin,Rest of world,imports,2025-Q1,420.2,1096.1
+product,imf-hardware,option1-origin,Rest of world,imports,2025-Q2,390.3,1287.2
+product,imf-hardware,option1-origin,Rest of world,imports,2025-Q3,479.9,1535.4
+product,imf-hardware,option1-origin,Rest of world,imports,2025-Q4,736.1,2026.5
+product,imf-hardware,option1-origin,Rest of world,imports,2026-Q1,598.8,2205.1
+product,imf-hardware,option1-origin,Rest of world,imports,2026-Q2,999.3,2814.1
+product,imf-hardware,option1-origin,Rest of world,imports,2026-Q3,736.4,3070.6

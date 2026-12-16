@@ -1,8 +1,8 @@
 hub,year,category,kept_as_recorded,made_in_hub_pct_reassigned_codes,origin_1,origin_2,origin_3,origin_4,origin_5
-NL,2025,AI compute hardware (IMF definition),848610 848620 848640 848690 854231 854232,0.0,CN 22.3%,US 13.7%,TW 13.0%,MX 12.7%,TH 9.9%
-NL,2025,Networking and telecom equipment (ONS definition),,2.5,CN 23.2%,VN 16.3%,TW 11.1%,CZ 10.1%,TH 6.8%
+NL,2025,AI compute hardware (IMF definition),848610 848620 848640 848690 854231 854232,0.0,CN 22.3%,US 13.8%,TW 13.0%,MX 12.6%,TH 9.9%
+NL,2025,Networking and telecom equipment (ONS definition),,2.4,CN 23.3%,VN 16.3%,TW 11.1%,CZ 10.1%,TH 6.8%
 NL,2025,"Computers, phones and other devices (ONS definition)",854239,0.0,CN 71.6%,VN 4.9%,PL 4.0%,IN 3.4%,DE 3.3%
-NL,2025,"Medical, robotic and autonomous equipment (ONS definition)",901812 901813 902212 901819 902214,0.0,CN 62.5%,DE 10.7%,MY 10.2%,PH 3.5%,BE 2.8%
+NL,2025,"Medical, robotic and autonomous equipment (ONS definition)",901812 901813 902212 901819 902214,0.0,CN 62.7%,DE 10.6%,MY 10.2%,PH 3.5%,BE 2.8%
 BE,2025,AI compute hardware (IMF definition),848610 848620 848640 848690 854231 854232,0.0,NL 31.5%,US 19.6%,CN 16.3%,CZ 10.5%,DE 6.8%
 BE,2025,Networking and telecom equipment (ONS definition),,0.0,NL 43.2%,CN 17.3%,FR 7.6%,DE 5.5%,US 3.5%
 BE,2025,"Computers, phones and other devices (ONS definition)",854239,0.0,NL 65.8%,CN 19.8%,DE 7.3%,FR 1.3%,PL 1.3%
