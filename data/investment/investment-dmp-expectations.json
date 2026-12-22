@@ -162,37 +162,37 @@
   },
   {
    "date": "2025-Q1",
-   "actual": 5.8,
+   "actual": 5.3,
    "expected": 5.8
   },
   {
    "date": "2025-Q2",
-   "actual": 2.2,
+   "actual": 2.3,
    "expected": 4.1
   },
   {
    "date": "2025-Q3",
-   "actual": 4.2,
+   "actual": 3.6,
    "expected": -3.6
   },
   {
    "date": "2025-Q4",
-   "actual": 3.5,
+   "actual": 3.2,
    "expected": -4.7
   },
   {
    "date": "2026-Q1",
-   "actual": 1.8,
+   "actual": 2.5,
    "expected": 2.4
   },
   {
    "date": "2026-Q2",
-   "actual": 5.2,
+   "actual": 4.9,
    "expected": 2.5
   },
   {
    "date": "2026-Q3",
-   "actual": 3.0,
+   "actual": 5.5,
    "expected": -1.6
   },
   {

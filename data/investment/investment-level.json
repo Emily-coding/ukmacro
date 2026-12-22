@@ -12,7 +12,7 @@
    "key": "business",
    "label": "Business investment",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/npel/qna"
   },
   {
@@ -24,7 +24,7 @@
   }
  ],
  "data_through": "2026-Q3",
- "next_release": "2026-12-22",
+ "next_release": "2027-02-12",
  "status": "ok",
  "data": [
   {
@@ -229,38 +229,38 @@
   },
   {
    "date": "2025-Q1",
-   "business": 108.778,
-   "total_gfcf": 109.885
+   "business": 108.237,
+   "total_gfcf": 109.679
   },
   {
    "date": "2025-Q2",
-   "business": 107.16,
-   "total_gfcf": 110.317
+   "business": 107.237,
+   "total_gfcf": 110.161
   },
   {
    "date": "2025-Q3",
-   "business": 109.837,
-   "total_gfcf": 111.156
+   "business": 109.173,
+   "total_gfcf": 110.848
   },
   {
    "date": "2025-Q4",
-   "business": 107.518,
-   "total_gfcf": 110.781
+   "business": 107.2,
+   "total_gfcf": 110.8
   },
   {
    "date": "2026-Q1",
-   "business": 110.745,
-   "total_gfcf": 112.731
+   "business": 110.946,
+   "total_gfcf": 112.425
   },
   {
    "date": "2026-Q2",
-   "business": 112.687,
-   "total_gfcf": 113.79
+   "business": 112.507,
+   "total_gfcf": 113.821
   },
   {
    "date": "2026-Q3",
-   "business": null,
-   "total_gfcf": 115.765
+   "business": 115.215,
+   "total_gfcf": 115.153
   }
  ],
  "theme": "blue-amber",

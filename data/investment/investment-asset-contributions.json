@@ -30,7 +30,7 @@
    "mark": "line"
   }
  ],
- "data_through": "2026-Q2",
+ "data_through": "2026-Q3",
  "status": "ok",
  "data": [
   {
@@ -227,51 +227,59 @@
   },
   {
    "date": "2025-Q1",
-   "ipp": 5.43,
-   "buildings": -1.76,
-   "ict_machinery": 2.34,
+   "ipp": 5.26,
+   "buildings": -2.08,
+   "ict_machinery": 2.29,
    "transport": 2.54,
-   "total": 8.78
+   "total": 8.24
   },
   {
    "date": "2025-Q2",
-   "ipp": 5.04,
-   "buildings": -1.46,
-   "ict_machinery": 1.82,
-   "transport": 1.52,
-   "total": 7.16
+   "ipp": 4.96,
+   "buildings": -1.61,
+   "ict_machinery": 2.08,
+   "transport": 1.58,
+   "total": 7.24
   },
   {
    "date": "2025-Q3",
-   "ipp": 5.67,
-   "buildings": -0.7,
-   "ict_machinery": 4.21,
-   "transport": 0.42,
-   "total": 9.84
+   "ipp": 5.53,
+   "buildings": -0.96,
+   "ict_machinery": 4.13,
+   "transport": 0.25,
+   "total": 9.17
   },
   {
    "date": "2025-Q4",
-   "ipp": 5.54,
-   "buildings": 0.78,
-   "ict_machinery": 1.98,
+   "ipp": 5.44,
+   "buildings": 0.53,
+   "ict_machinery": 2.04,
    "transport": -1.03,
-   "total": 7.52
+   "total": 7.2
   },
   {
    "date": "2026-Q1",
-   "ipp": 6.12,
-   "buildings": 1.13,
-   "ict_machinery": 2.14,
-   "transport": 1.13,
-   "total": 10.74
+   "ipp": 5.92,
+   "buildings": 0.78,
+   "ict_machinery": 2.31,
+   "transport": 1.7,
+   "total": 10.95
   },
   {
    "date": "2026-Q2",
-   "ipp": 6.56,
-   "buildings": 3.12,
-   "ict_machinery": 2.67,
-   "transport": 0.11,
-   "total": 12.69
+   "ipp": 6.72,
+   "buildings": 2.32,
+   "ict_machinery": 2.49,
+   "transport": 0.74,
+   "total": 12.51
+  },
+  {
+   "date": "2026-Q3",
+   "ipp": 6.54,
+   "buildings": 3.62,
+   "ict_machinery": 3.44,
+   "transport": 1.39,
+   "total": 15.22
   }
  ],
  "theme": "blue-amber",
