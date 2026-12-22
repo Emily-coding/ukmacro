@@ -12,7 +12,7 @@
    "key": "qoq",
    "label": "Quarter on quarter",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyq/qna"
   },
   {
@@ -20,12 +20,12 @@
    "label": "Year on year",
    "_source": "live",
    "mark": "line",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyr/qna"
   }
  ],
- "data_through": "2026-Q2",
- "next_release": null,
+ "data_through": "2026-Q3",
+ "next_release": "2027-02-12",
  "status": "ok",
  "data": [
   {
@@ -91,7 +91,7 @@
   {
    "date": "2025-Q1",
    "qoq": 0.6,
-   "yoy": 1.8
+   "yoy": 1.7
   },
   {
    "date": "2025-Q2",
@@ -101,22 +101,27 @@
   {
    "date": "2025-Q3",
    "qoq": 0.2,
-   "yoy": 1.2
+   "yoy": 1.1
   },
   {
    "date": "2025-Q4",
-   "qoq": 0.0,
-   "yoy": 0.8
+   "qoq": 0.1,
+   "yoy": 0.9
   },
   {
    "date": "2026-Q1",
    "qoq": 0.6,
-   "yoy": 0.8
+   "yoy": 0.9
   },
   {
    "date": "2026-Q2",
    "qoq": 0.5,
    "yoy": 1.4
+  },
+  {
+   "date": "2026-Q3",
+   "qoq": 0.6,
+   "yoy": 1.8
   }
  ],
  "theme": "blue-amber",

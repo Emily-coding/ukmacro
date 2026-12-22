@@ -12,19 +12,19 @@
    "key": "gdp",
    "label": "GDP",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/qna"
   },
   {
    "key": "gdp_per_head",
    "label": "GDP per head",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/qna"
   }
  ],
- "data_through": "2026-Q2",
- "next_release": null,
+ "data_through": "2026-Q3",
+ "next_release": "2027-02-12",
  "status": "ok",
  "data": [
   {
@@ -229,33 +229,38 @@
   },
   {
    "date": "2025-Q1",
-   "gdp": 104.769,
-   "gdp_per_head": 100.628
+   "gdp": 104.739,
+   "gdp_per_head": 100.599
   },
   {
    "date": "2025-Q2",
-   "gdp": 104.776,
-   "gdp_per_head": 100.542
+   "gdp": 104.75,
+   "gdp_per_head": 100.523
   },
   {
    "date": "2025-Q3",
-   "gdp": 104.967,
-   "gdp_per_head": 100.675
+   "gdp": 104.947,
+   "gdp_per_head": 100.685
   },
   {
    "date": "2025-Q4",
-   "gdp": 104.978,
-   "gdp_per_head": 100.637
+   "gdp": 105.033,
+   "gdp_per_head": 100.742
   },
   {
    "date": "2026-Q1",
-   "gdp": 105.651,
-   "gdp_per_head": 101.237
+   "gdp": 105.693,
+   "gdp_per_head": 101.341
   },
   {
    "date": "2026-Q2",
-   "gdp": 106.214,
-   "gdp_per_head": 101.722
+   "gdp": 106.209,
+   "gdp_per_head": 101.808
+  },
+  {
+   "date": "2026-Q3",
+   "gdp": 106.869,
+   "gdp_per_head": 102.34
   }
  ],
  "theme": "blue-amber",
