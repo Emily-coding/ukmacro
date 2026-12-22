@@ -275,45 +275,45 @@
   },
   {
    "date": "2025-Q1",
-   "EU": 103.6,
-   "US": 79.4,
+   "EU": 103.4,
+   "US": 79.3,
    "East Asia": 11.5,
-   "Rest of world": 65.3
+   "Rest of world": 65.2
   },
   {
    "date": "2025-Q2",
-   "EU": 105.3,
-   "US": 79.9,
+   "EU": 104.9,
+   "US": 79.7,
    "East Asia": 11.7,
-   "Rest of world": 65.8
+   "Rest of world": 65.7
   },
   {
    "date": "2025-Q3",
-   "EU": 108.8,
-   "US": 81.2,
+   "EU": 108.1,
+   "US": 80.9,
    "East Asia": 12.0,
-   "Rest of world": 65.9
+   "Rest of world": 65.7
   },
   {
    "date": "2025-Q4",
-   "EU": 112.5,
-   "US": 83.3,
+   "EU": 111.7,
+   "US": 83.1,
    "East Asia": 12.2,
-   "Rest of world": 66.8
+   "Rest of world": 66.7
   },
   {
    "date": "2026-Q1",
-   "EU": 114.5,
-   "US": 83.3,
+   "EU": 113.7,
+   "US": 83.2,
    "East Asia": 12.5,
    "Rest of world": 67.6
   },
   {
    "date": "2026-Q2",
-   "EU": 116.0,
-   "US": 84.1,
+   "EU": 115.7,
+   "US": 84.2,
    "East Asia": 12.5,
-   "Rest of world": 67.8
+   "Rest of world": 67.9
   }
  ],
  "theme": "blue-amber",

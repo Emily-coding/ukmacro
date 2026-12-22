@@ -34,8 +34,8 @@
     {
      "label": "Data (information services)",
      "values": {
-      "imports": 87,
-      "exports": 181
+      "imports": 89,
+      "exports": 182
      }
     }
    ]
@@ -46,8 +46,8 @@
     {
      "label": "R&D services",
      "values": {
-      "imports": 63,
-      "exports": 44
+      "imports": 64,
+      "exports": 43
      }
     },
     {
@@ -65,14 +65,14 @@
     {
      "label": "Cloud, software, AI services",
      "values": {
-      "imports": 107,
+      "imports": 109,
       "exports": 122
      }
     },
     {
      "label": "Telecoms networks",
      "values": {
-      "imports": -5,
+      "imports": -4,
       "exports": 15
      }
     },
@@ -86,8 +86,8 @@
     {
      "label": "Consulting and technical*",
      "values": {
-      "imports": 63,
-      "exports": 47
+      "imports": 64,
+      "exports": 46
      }
     }
    ]

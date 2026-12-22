@@ -275,14 +275,14 @@
   },
   {
    "date": "2025-Q1",
-   "EU": 36.5,
+   "EU": 36.4,
    "US": 16.9,
    "East Asia": 3.3,
-   "Rest of world": 18.4
+   "Rest of world": 18.3
   },
   {
    "date": "2025-Q2",
-   "EU": 37.3,
+   "EU": 37.4,
    "US": 17.1,
    "East Asia": 3.4,
    "Rest of world": 19.3
@@ -299,19 +299,19 @@
    "EU": 40.0,
    "US": 19.1,
    "East Asia": 4.0,
-   "Rest of world": 21.2
+   "Rest of world": 21.3
   },
   {
    "date": "2026-Q1",
-   "EU": 41.2,
-   "US": 19.4,
+   "EU": 41.3,
+   "US": 19.5,
    "East Asia": 4.3,
    "Rest of world": 22.0
   },
   {
    "date": "2026-Q2",
-   "EU": 41.7,
-   "US": 19.9,
+   "EU": 41.8,
+   "US": 20.0,
    "East Asia": 4.4,
    "Rest of world": 22.4
   }

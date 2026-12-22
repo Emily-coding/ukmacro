@@ -289,15 +289,15 @@
   },
   {
    "date": "2025-Q3",
-   "EU": 15.1,
+   "EU": 15.2,
    "US": 12.4,
    "East Asia": 6.8,
    "Rest of world": 8.1
   },
   {
    "date": "2025-Q4",
-   "EU": 15.7,
-   "US": 12.6,
+   "EU": 15.8,
+   "US": 12.7,
    "East Asia": 6.8,
    "Rest of world": 8.5
   },
@@ -310,10 +310,10 @@
   },
   {
    "date": "2026-Q2",
-   "EU": 16.4,
-   "US": 13.7,
+   "EU": 16.5,
+   "US": 13.8,
    "East Asia": 6.2,
-   "Rest of world": 9.2
+   "Rest of world": 9.3
   }
  ],
  "theme": "blue-amber",

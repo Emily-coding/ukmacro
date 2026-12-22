@@ -39,7 +39,7 @@
    "label": "ChatGPT launch"
   }
  ],
- "data_through": "2026-Q2",
+ "data_through": "2026-Q3",
  "status": "ok",
  "data": [
   {
@@ -296,45 +296,52 @@
   },
   {
    "date": "2025-Q1",
-   "EU_exports": 26.73,
-   "NonEU_exports": 39.12,
-   "EU_imports": 15.54,
-   "NonEU_imports": 27.29
+   "EU_exports": 26.61,
+   "NonEU_exports": 38.97,
+   "EU_imports": 15.57,
+   "NonEU_imports": 27.38
   },
   {
    "date": "2025-Q2",
-   "EU_exports": 28.18,
-   "NonEU_exports": 40.5,
-   "EU_imports": 15.49,
-   "NonEU_imports": 26.51
+   "EU_exports": 27.91,
+   "NonEU_exports": 40.38,
+   "EU_imports": 15.45,
+   "NonEU_imports": 26.59
   },
   {
    "date": "2025-Q3",
-   "EU_exports": 28.66,
-   "NonEU_exports": 39.77,
-   "EU_imports": 16.11,
-   "NonEU_imports": 26.24
+   "EU_exports": 28.34,
+   "NonEU_exports": 39.5,
+   "EU_imports": 16.28,
+   "NonEU_imports": 26.15
   },
   {
    "date": "2025-Q4",
-   "EU_exports": 28.91,
-   "NonEU_exports": 42.9,
-   "EU_imports": 16.83,
-   "NonEU_imports": 26.87
+   "EU_exports": 28.82,
+   "NonEU_exports": 43.06,
+   "EU_imports": 16.94,
+   "NonEU_imports": 27.53
   },
   {
    "date": "2026-Q1",
-   "EU_exports": 28.77,
-   "NonEU_exports": 40.24,
-   "EU_imports": 16.61,
-   "NonEU_imports": 27.6
+   "EU_exports": 28.65,
+   "NonEU_exports": 40.36,
+   "EU_imports": 16.75,
+   "NonEU_imports": 27.66
   },
   {
    "date": "2026-Q2",
-   "EU_exports": 29.63,
-   "NonEU_exports": 41.47,
-   "EU_imports": 16.76,
-   "NonEU_imports": 27.17
+   "EU_exports": 29.85,
+   "NonEU_exports": 41.66,
+   "EU_imports": 16.88,
+   "NonEU_imports": 27.6
+  },
+  {
+   "date": "2026-Q3",
+   "EU_exports": 30.38,
+   "NonEU_exports": 43.14,
+   "EU_imports": 16.86,
+   "NonEU_imports": 28.94
   }
  ],
  "theme": "blue-amber",
