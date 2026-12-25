@@ -8115,10 +8115,14 @@
 [
 "2026-08",
 4.6
+],
+[
+"2026-09",
+4.7
 ]
 ],
 "source_url": "https://data-explorer.oecd.org",
-"stored": "2026-11-20"
+"stored": "2026-12-25"
 },
 "unemployment-g7/ita": {
 "obs": [
